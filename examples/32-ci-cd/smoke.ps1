@@ -13,3 +13,5 @@ try {
     Write-Host 'Published executable smoke tests passed.'
 }
 finally { Remove-Item -LiteralPath $err -ErrorAction SilentlyContinue }
+
+exit 0
